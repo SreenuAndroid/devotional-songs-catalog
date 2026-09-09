@@ -1,10 +1,10 @@
 {
-  "version": 8,
-  "updatedAt": "2026-08-27T00:00:00Z",
+  "version": 9,
+  "updatedAt": "2026-09-09T00:00:00Z",
   "titleTe": "భక్తి గీతాలు",
   "titleEn": "Devotional Songs",
   "source": "Devotional Songs.pdf",
-  "totalSongs": 173,
+  "totalSongs": 174,
   "categories": [
     {
       "id": "vinayaka",
@@ -73,8 +73,8 @@
       "id": "anjaneya",
       "nameTe": "ఆంజనేయుడు",
       "file": "categories/anjaneya.json",
-      "version": 3,
-      "songCount": 7,
+      "version": 4,
+      "songCount": 8,
       "order": 8,
       "image": "images/anjaneya.png"
     },
