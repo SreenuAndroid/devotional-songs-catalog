@@ -1,10 +1,10 @@
 {
-  "version": 11,
-  "updatedAt": "2026-11-27T00:00:00Z",
+  "version": 12,
+  "updatedAt": "2026-12-07T00:00:00Z",
   "titleTe": "భక్తి గీతాలు",
   "titleEn": "Devotional Songs",
   "source": "Devotional Songs.pdf",
-  "totalSongs": 178,
+  "totalSongs": 180,
   "categories": [
     {
       "id": "vinayaka",
@@ -28,8 +28,8 @@
       "id": "venkateswara",
       "nameTe": "వేంకటేశుడు",
       "file": "categories/venkateswara.json",
-      "version": 7,
-      "songCount": 13,
+      "version": 8,
+      "songCount": 14,
       "order": 3,
       "image": "images/venkateswara.png"
     },
@@ -46,8 +46,8 @@
       "id": "sri-krishna",
       "nameTe": "శ్రీ కృష్ణుడు",
       "file": "categories/sri-krishna.json",
-      "version": 4,
-      "songCount": 11,
+      "version": 5,
+      "songCount": 12,
       "order": 5,
       "image": "images/sri-krishna.png"
     },
