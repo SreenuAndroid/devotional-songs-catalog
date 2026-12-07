@@ -1,10 +1,10 @@
 {
-  "version": 12,
+  "version": 13,
   "updatedAt": "2026-12-07T00:00:00Z",
   "titleTe": "భక్తి గీతాలు",
   "titleEn": "Devotional Songs",
   "source": "Devotional Songs.pdf",
-  "totalSongs": 180,
+  "totalSongs": 181,
   "categories": [
     {
       "id": "vinayaka",
@@ -100,8 +100,8 @@
       "id": "nagaraja",
       "nameTe": "నాగరాజ",
       "file": "categories/nagaraja.json",
-      "version": 3,
-      "songCount": 6,
+      "version": 4,
+      "songCount": 7,
       "order": 11,
       "image": "images/nagaraja.png"
     },
