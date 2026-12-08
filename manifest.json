@@ -1,17 +1,17 @@
 {
-  "version": 14,
+  "version": 15,
   "updatedAt": "2026-12-08T00:00:00Z",
   "titleTe": "భక్తి గీతాలు",
   "titleEn": "Devotional Songs",
   "source": "Devotional Songs.pdf",
-  "totalSongs": 181,
+  "totalSongs": 184,
   "categories": [
     {
       "id": "vinayaka",
       "nameTe": "వినాయకుడు",
       "file": "categories/vinayaka.json",
-      "version": 4,
-      "songCount": 19,
+      "version": 5,
+      "songCount": 20,
       "order": 1,
       "image": "images/vinayaka.png"
     },
@@ -109,8 +109,8 @@
       "id": "ayyappa",
       "nameTe": "అయ్యప్ప - మణికంఠ",
       "file": "categories/ayyappa.json",
-      "version": 3,
-      "songCount": 36,
+      "version": 4,
+      "songCount": 38,
       "order": 12,
       "image": "images/ayyappa.png"
     },
